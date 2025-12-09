@@ -1,0 +1,7 @@
+module.exports = {
+    db: {
+        filename: './condoGestDb.db'
+    }
+}
+
+// since this file contains no important information, it's added to the repository

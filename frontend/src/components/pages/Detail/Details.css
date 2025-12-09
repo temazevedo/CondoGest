@@ -1,0 +1,13 @@
+.action-button {
+    margin-right: 5px;
+}
+
+.table-button {
+    margin-left: 5px;
+}
+
+.file-viewer {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 20;
+}
